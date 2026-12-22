@@ -189,7 +189,7 @@ Moving hosting to Cloudflare Workers was considered for the multi-tenant product
 | Competitors and market | [MARKET_REPORT_2026-11.md](MARKET_REPORT_2026-11.md) |
 | Reporting a vulnerability | [SECURITY.md](../SECURITY.md) |
 | Owner tasks (key rotation, old Firebase project) | [OWNER-TODO.md](../OWNER-TODO.md) |
-| Releases | [RELEASING.md](../RELEASING.md), [CHANGELOG.md](../CHANGELOG.md) |
+| Past versions | [CHANGELOG.md](../CHANGELOG.md) |
 
 ## The archive and its backup
 
