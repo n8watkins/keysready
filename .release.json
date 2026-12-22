@@ -3,7 +3,8 @@
     "web/package.json",
     "web/package-lock.json"
   ],
-  "workflows": "package",
   "repository": "n8watkins/keysready",
-  "visibility": "public"
+  "visibility": "public",
+  "level": "light",
+  "branchRules": true
 }

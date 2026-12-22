@@ -60,14 +60,13 @@ KeysReady began as a one-day 2025 prototype and was rebuilt in 2026; this reposi
 [`docs/HISTORY.md`](docs/HISTORY.md) covers where it came from, why the old history was not carried over, and the security and product lessons.
 The product definition is in [`docs/PRODUCT.md`](docs/PRODUCT.md) and the competitor research in [`docs/MARKET_REPORT_2026-11.md`](docs/MARKET_REPORT_2026-11.md).
 
-## Commits and releases
+## Commits
 
-Commits follow [Conventional Commits](https://www.conventionalcommits.org) (`feat: ...`, `fix: ...`, `docs: ...`), and releases are cut with [release-kit](https://github.com/n8watkins/release-kit); see [`RELEASING.md`](RELEASING.md).
+Commits follow [Conventional Commits](https://www.conventionalcommits.org) (`feat: ...`, `fix: ...`, `docs: ...`), checked by [release-kit](https://github.com/n8watkins/release-kit).
 `npm install` at the repository root turns on a `commit-msg` hook that checks each message, and CI checks pushed commits and pull request titles.
-`npm run release:check` at the root installs `web/` and `landing/` and runs their lint, types and build; it is what a release runs before it publishes.
+`npm run release:check` at the root installs `web/` and `landing/` and runs their lint, types and build.
 
-Releasing is optional and only for this repository: a fork never has to tag, release or set up anything.
-The Release workflow runs only in `n8watkins/keysready`, so pushing a tag in a fork publishes nothing.
+This repository cuts no versioned releases, and a pushed tag publishes nothing.
 The hook only checks message format; `git commit --no-verify` skips it.
 
 ## Security
